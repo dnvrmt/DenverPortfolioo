@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DenverPortfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Main Fixed Container Frame -->
+    <div class="portfolio-container">
+        
+        <!-- Header / Navigation Bar -->
+        <header class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-sparkles"></i>
+                <span>DENVER</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="nav-btn">Home</a>
+                <span class="divider">|</span>
+                <a href="#about" class="nav-btn active">About</a>
+                <span class="divider">|</span>
+                <a href="#journal" class="nav-btn">My Journal</a>
+                <span class="divider">|</span>
+                <a href="#education" class="nav-btn">Education</a>
+                <span class="divider">|</span>
+                <a href="#skills" class="nav-btn">Skills</a>
+                <span class="divider">|</span>
+                <a href="#contact" class="nav-btn">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn enlarge-btn" type="button" aria-label="Search portfolio"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <div class="profile-avatar enlarge-btn">
+                    <!-- CHANGEABLE PROFILE IMAGE -->
+                    <img src="PHOTO/dennn.jpeg" alt="Denver profile photo" id="nav-profile-img">
+                </div>
+                <button class="talk-btn enlarge-btn" type="button">
+                    <i class="fa-solid fa-paper-plane"></i> Let's Talk
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Scrollable Content Section -->
+        <main class="scroll-content">
+            <!-- Fixed Model Image overlaying sections (Optional / Customizable) -->
+            <div class="hero-image-overlay">
+                <!-- CHANGEABLE CENTRAL MODEL/HERO IMAGE -->
+                <img src="PHOTO/dennn.jpeg" alt="Denver portrait" id="main-hero-img">
+            </div>
+
+            <!-- SECTION 1: HOME -->
+            <section id="home" class="section home-section">
+                <div class="hero-title-top">
+                    <p class="hero-roles">IT STUDENT <i></i> WEB DEVELOPER <i></i> UI/UX ENTHUSIAST</p>
+                    <h1><span class="hero-prefix">Hi, I’m</span> <span class="hero-name">DENVER MANATO</span></h1>
+                    <p class="hero-description">I design and develop modern, responsive, and user-friendly websites that create meaningful digital experiences.</p>
+                    <div class="hero-actions">
+                        <a class="primary-action" href="#projects"><i class="fa-solid fa-laptop"></i> View My Work</a>
+                        <a class="secondary-action" href="#contact"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                    </div>
+                    <div class="home-socials">
+                        <span>LET'S CONNECT</span>
+                        <a href="https://www.tiktok.com/@denvermanato" target="_blank" rel="noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div id="projects" class="home-collage" aria-label="Selected projects">
+                    <figure class="collage-project collage-project-one">
+                        <img src="den.jpeg" alt="Denver portrait">
+                    </figure>
+                    <figure class="collage-project collage-project-two">
+                        <img src="denver.jpeg" alt="Denver portrait">
+                    </figure>
+                    <figure class="collage-project collage-project-three">
+                        <img src="ver.jpeg" alt="Denver portrait">
+                    </figure>
+                </div>
+                <div class="home-bottom">
+                    <section class="what-i-do" aria-labelledby="what-i-do-title">
+                        <h2 id="what-i-do-title">WHAT I DO</h2>
+                        <div class="home-service-grid">
+                            <article><span><i class="fa-solid fa-code"></i></span><div><h3>Web Development</h3><p>Building responsive and high-performance websites with clean code.</p></div></article>
+                            <article><span><i class="fa-solid fa-paintbrush"></i></span><div><h3>UI/UX Design</h3><p>Designing intuitive and engaging interfaces that enhance user experience.</p></div></article>
+                            <article><span><i class="fa-solid fa-rocket"></i></span><div><h3>Problem Solving</h3><p>Turning ideas into real solutions through logic, creativity, and code.</p></div></article>
+                        </div>
+                    </section>
+                    <section class="journey-stats" aria-labelledby="journey-title">
+                        <h2 id="journey-title">A GLIMPSE OF MY JOURNEY</h2>
+                        <div class="stats-grid">
+                            <article><i class="fa-solid fa-graduation-cap"></i><strong>3+</strong><span>Years of Learning</span></article>
+                            <article><i class="fa-solid fa-code"></i><strong>3+</strong><span>Projects Completed</span></article>
+                            <article><i class="fa-solid fa-mug-hot"></i><strong>223+</strong><span>Hours of Coding</span></article>
+                            <article><i class="fa-regular fa-star"></i><strong>100%</strong><span>Passion &amp; Dedication</span></article>
+                        </div>
+                    </section>
+                </div>
+                <blockquote class="home-quote"><i class="fa-solid fa-quote-left"></i><p>Code is not just what I write, it's how I solve problems and create impact.</p><i class="fa-solid fa-quote-right"></i></blockquote>
+            </section>
+
+            <!-- SECTION 2: ABOUT -->
+            <section id="about" class="section about-section">
+                <aside class="about-profile-column">
+                    <header class="about-page-heading">
+                        <h2>ABOUT<br><span>ME</span></h2>
+                        <p>I'm a passionate IT student who enjoys building digital solutions and turning ideas into real-world impact through code, creativity, and teamwork.</p>
+                    </header>
+                    <img src="signature-transparent.png" alt="Denver Manato signature" class="about-signature">
+
+                    <article class="about-panel profile-card">
+                        <img src="PHOTO/dennn.jpeg" alt="Denver Manato" class="about-avatar">
+                        <div class="profile-identity">
+                            <h3>Denver A. Manato</h3>
+                            <p>BS IN INFORMATION TECHNOLOGY</p>
+                            <span class="college-badge"><i class="fa-solid fa-graduation-cap"></i> 3rd Year College Student</span>
+                        </div>
+                        <dl class="profile-facts">
+                            <div><dt><i class="fa-regular fa-user"></i> Age</dt><dd>20</dd></div>
+                            <div><dt><i class="fa-regular fa-calendar"></i> Birthday</dt><dd>June 16, 2006</dd></div>
+                            <div><dt><i class="fa-solid fa-location-dot"></i> Birthplace</dt><dd>Pinamalayan, Oriental Mindoro</dd></div>
+                            <div><dt><i class="fa-solid fa-book-open"></i> Course</dt><dd>BS in Information Technology</dd></div>
+                            <div><dt><i class="fa-solid fa-chart-simple"></i> Year Level</dt><dd>3rd Year College Student</dd></div>
+                        </dl>
+                    </article>
+
+                    <article class="about-panel verse-card">
+                        <h3><i class="fa-solid fa-cross"></i> FAVORITE BIBLE VERSE</h3>
+                        <div class="verse-quote">
+                            <span class="quote-mark">“</span>
+                            <p>I can do all things through Christ who strengthens me.</p>
+                        </div>
+                        <p class="verse-source">Philippians 4:13</p>
+                    </article>
+                </aside>
+
+                <div class="about-content-grid">
+                    <div class="about-top-grid">
+                        <article class="about-panel interests-panel">
+                            <h3><i class="fa-regular fa-heart"></i> INTERESTS</h3>
+                            <div class="interest-item">
+                                <span><i class="fa-solid fa-volleyball"></i></span>
+                                <div>
+                                    <h4>Volleyball</h4>
+                                    <p>I enjoy playing volleyball and working on team activities.</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <span><i class="fa-solid fa-gamepad"></i></span>
+                                <div>
+                                    <h4>Playing Mobile Games</h4>
+                                    <p>I'm interested in playing Mobile Games and spending time with my friends.</p>
+                                </div>
+                            </div>
+                            <div class="interest-item">
+                                <span><i class="fa-solid fa-paintbrush"></i></span>
+                                <div>
+                                    <h4>Designing Pubmats</h4>
+                                    <p>I enjoy creating visual materials for events and organizations.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="about-panel before-after-card">
+                            <h3><i class="fa-solid fa-shuffle"></i> BEFORE &amp; AFTER</h3>
+                            <div class="compare-photos">
+                                <button type="button" class="compare-panel before-panel" aria-label="Expand before photo">
+                                    <span>BEFORE</span>
+                                    
+                                    <img src="before.jpg" alt="Denver before photo">
+                                </button>
+                                <button type="button" class="compare-arrow" aria-label="Show after photo">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                                <button type="button" class="compare-panel after-panel" aria-label="Expand after photo">
+                                    <span>AFTER</span>
+                                    <img src="pogi.jpeg" alt="Denver after portrait">
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SECTION 3: JOURNAL -->
+            <section id="journal" class="section journal-section" aria-labelledby="journal-title">
+                <div class="journal-content">
+                    <header class="journal-heading">
+                        <h2 id="journal-title">My <span>Journal</span></h2>
+                        <p>A personal space to document my learnings, reflections, and milestones throughout my educational journey.</p>
+                    </header>
+                    <div class="journal-grid">
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-solid fa-book-open"></i></span><h3>Learning Log</h3><p>Document key lessons and concepts from each step of my journey.</p></article>
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-solid fa-pen-to-square"></i></span><h3>Reflections</h3><p>Write down my thoughts and insights that shape my growth and mindset.</p></article>
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-solid fa-crosshairs"></i></span><h3>Goals Tracker</h3><p>Set goals, track my progress, and celebrate my achievements.</p></article>
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-regular fa-bookmark"></i></span><h3>Milestones</h3><p>Highlight important moments and accomplishments along the way.</p></article>
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-solid fa-chart-column"></i></span><h3>Progress Overview</h3><p>Review my growth over time with a clear view of my journey.</p></article>
+                        <article class="journal-card"><span class="journal-icon"><i class="fa-regular fa-star"></i></span><h3>Personal Insights</h3><p>Capture ideas and takeaways that inspire my future decisions.</p></article>
+                    </div>
+                </div>
+                <div class="journal-visual">
+                    <button class="journal-book" type="button" aria-label="Open My Journal">
+                        <span class="journal-pages"></span>
+                        <span class="journal-cover">
+                            <span class="book-title">My <span>Journal</span><i></i></span>
+                            <i class="fa-solid fa-graduation-cap book-mark"></i>
+                        </span>
+                        <span class="journal-tabs"><span>LEARN</span><span>GROW</span><span>REFLECT</span><span>CREATE</span><span>GOALS</span></span>
+                        <span class="journal-strap"><span></span></span>
+                    </button>
+                </div>
+            </section>
+
+            <dialog class="journal-dialog" aria-labelledby="journal-dialog-title">
+                <button class="journal-dialog-close" type="button" aria-label="Close My Journal"><i class="fa-solid fa-xmark"></i></button>
+                <div class="journal-dialog-book">
+                    <div class="journal-dialog-spread">
+                        <header class="journal-album-heading">
+                            <div><span>MY JOURNAL &middot; PHOTO ALBUM</span><h2 id="journal-dialog-title">Moments Along the Way</h2></div>
+                            <span class="journal-photo-count" aria-live="polite">01 / 04</span>
+                        </header>
+                        <div class="journal-photo-stage" role="group" aria-label="Journal photo gallery">
+                            <article class="journal-photo-card" data-photo-index="0" data-position="front" role="group" tabindex="0" aria-label="River memory">
+                                <img src="den.jpeg" alt="A quiet moment by the river">
+                                <input class="journal-photo-caption" type="text" value="A quiet moment by the river" maxlength="90" aria-label="Caption for river photo">
+                            </article>
+                            <article class="journal-photo-card" data-photo-index="1" data-position="right" role="group" tabindex="0" aria-label="Waterfall memory">
+                                <img src="ver.jpeg" alt="A day exploring a waterfall">
+                                <input class="journal-photo-caption" type="text" value="A day exploring a waterfall" maxlength="90" aria-label="Caption for waterfall photo">
+                            </article>
+                            <article class="journal-photo-card" data-photo-index="2" data-position="back" role="group" tabindex="0" aria-label="Outdoor travel memory">
+                                <img src="denver.jpeg" alt="A travel selfie outdoors">
+                                <input class="journal-photo-caption" type="text" value="A little memory from outdoors" maxlength="90" aria-label="Caption for outdoor photo">
+                            </article>
+                            <article class="journal-photo-card" data-photo-index="3" data-position="left" role="group" tabindex="0" aria-label="City memory">
+                                <img src="PHOTO/dennn.jpeg" alt="A black and white moment at the train station">
+                                <input class="journal-photo-caption" type="text" value="A moment between destinations" maxlength="90" aria-label="Caption for train station photo">
+                            </article>
+                        </div>
+                        <footer class="journal-album-controls">
+                            <button type="button" class="journal-photo-prev" aria-label="Previous photo"><i class="fa-solid fa-arrow-left"></i></button>
+                            <span>Use the arrows or select a photo</span>
+                            <button type="button" class="journal-photo-next" aria-label="Next photo"><i class="fa-solid fa-arrow-right"></i></button>
+                            <button type="button" class="journal-photo-add" aria-label="Add a photo"><i class="fa-solid fa-plus"></i></button>
+                            <input class="journal-photo-upload" type="file" accept="image/*" multiple hidden>
+                        </footer>
+                    </div>
+                    <div class="journal-dialog-cover" aria-hidden="true"><span>My <b>Journal</b><i></i></span><i class="fa-solid fa-graduation-cap"></i></div>
+                </div>
+            </dialog>
+
+            <!-- SECTION 4: EDUCATION -->
+            <section id="education" class="section education-section">
+                <div class="left-edu-header">
+                    <span class="script-tag">Knowledge builds a bigger future</span>
+                    <p class="sub-label"><i class="fa-solid fa-sparkle"></i> My Educational Journey</p>
+                    <h2>Education <br><span class="big-text">Background</span></h2>
+                    <p class="desc">Education is the foundation of my dreams. It gives me the knowledge, skills, and confidence to build the future I want.</p>
+                    
+                    <div class="quote-box enlarge-btn">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>Every lesson, every experience, brings me closer to the person I want to be.</p>
+                        <span>— Denver</span>
+                    </div>
+                </div>
+
+                <div class="right-edu-content">
+                    <div class="timeline-list">
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-shapes"></i></div>
+                            <div class="details">
+                                <span class="level">Day Care</span>
+                                <h4>Proper Bansud Day Care Center</h4>
+                                <span class="loc">Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2010 - 2011</span>
+                            </div>
+                            <p class="side-note">The first steps in my learning journey.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Proper+Bansud+Day+Care+Center%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-shapes"></i></div>
+                            <div class="details">
+                                <span class="level">Kindergarten</span>
+                                <h4>Proper Bansud Elementary School</h4>
+                                <span class="loc">Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2011 - 2012</span>
+                            </div>
+                            <p class="side-note">The beginning of my learning journey.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Proper+Bansud+Elementary+School%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="details">
+                                <span class="level">Elementary School</span>
+                                <h4>Proper Bansud Elementary School</h4>
+                                <span class="loc">Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2012 - 2018</span>
+                            </div>
+                            <p class="side-note">Built my foundation in learning, friendship, and discipline.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Proper+Bansud+Elementary+School%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-book-open"></i></div>
+                            <div class="details">
+                                <span class="level">High School</span>
+                                <h4>Pag-asa National High School</h4>
+                                <span class="loc">Pag-asa, Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2018 - 2022</span>
+                            </div>
+                            <p class="side-note">Gained new perspectives, stronger values, and bigger dreams.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pag-asa+National+High+School%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-atom"></i></div>
+                            <div class="details">
+                                <span class="level">Senior High School</span>
+                                <h4>Pag-asa National High School</h4>
+                                <span class="loc">Pag-asa, Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2022 - 2024</span>
+                            </div>
+                            <p class="side-note">Focused on my strand, learned new skills, and prepared for the future.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pag-asa+National+High+School%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+
+                        <div class="timeline-item enlarge-btn">
+                            <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="details">
+                                <span class="level">College</span>
+                                <h4>Polytechnic University of the Philippines (Bansud Campus)</h4>
+                                <span class="loc">Bansud, Oriental Mindoro</span>
+                                <span class="year"><i class="fa-regular fa-calendar"></i> 2024 - Present</span>
+                            </div>
+                            <p class="side-note">Continuing my journey, turning my passion into purpose.</p>
+                            <a class="edu-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Polytechnic+University+of+the+Philippines+Bansud+Campus%2C+Bansud%2C+Oriental+Mindoro%2C+Philippines" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> View on Map <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SECTION 4: SKILLS -->
+            <section id="skills" class="section skills-section">
+                <div class="left-skills-header">
+                    <span class="script-tag">Skills today,<br>opportunities<br>tomorrow.</span>
+                    <p class="sub-label"><i class="fa-solid fa-sparkle"></i> My Professional Skills</p>
+                    <h2>SKILLS</h2>
+                    <p class="desc">I've developed a diverse set of skills that help me turn ideas into reality and create meaningful designs.</p>
+                    
+                    <div class="pill-tags">
+                        <span class="pill">Creative</span><span class="pill">Problem-Solving</span>
+                        <span class="pill">Detail-Oriented</span><span class="pill">Adaptable</span>
+                        <span class="pill">Team Player</span><span class="pill">Always Learning</span>
+                    </div>
+
+                    <div class="quote-box skills-quote">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>Skills are not just what you know, but how you apply them.</p>
+                        <span>— Denver</span>
+                    </div>
+                </div>
+
+                <div class="right-skills-content">
+                    <!-- Technical Skills -->
+                    <div class="white-card enlarge-btn technical-skill-card">
+                        <h3><i class="fa-solid fa-sparkle"></i> Technical Skills</h3>
+                        <p class="sub-desc">Tools and technologies I use to bring ideas to life.</p>
+                        <div class="skills-grid">
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-solid fa-scissors"></i> CapCut</span><span>70%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-solid fa-image"></i> Photoshop</span><span>80%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 50%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-solid fa-code"></i> DEV-C++</span><span>65%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-brands fa-java"></i> Java Eclipse</span><span>65%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 65%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-solid fa-code"></i> VS Code</span><span>90%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 70%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-brands fa-python"></i> PyCharm</span><span>75%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 75%;"></div></div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="info"><span><i class="fa-solid fa-palette"></i> Canva</span><span>85%</span></div>
+                                <div class="progress-bg"><div class="progress" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Creative Skills -->
+                    <div class="white-card enlarge-btn creative-skills-card">
+                        <h3><i class="fa-solid fa-sparkle"></i> Creative Skills</h3>
+                        <div class="creative-skills-row">
+                            <div class="creative-item enlarge-btn"><i class="fa-solid fa-layer-group"></i><p>Video Editing</p></div>
+                            <div class="creative-item enlarge-btn"><i class="fa-solid fa-palette"></i><p>Branding</p></div>
+                            <div class="creative-item enlarge-btn"><i class="fa-solid fa-paintbrush"></i><p>Illustration</p></div>
+                            <div class="creative-item enlarge-btn"><i class="fa-solid fa-images"></i><p>Visual Storytelling</p></div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="dark-card enlarge-btn tools-skills-card">
+                        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Software</h3>
+                        <p class="sub-desc">Platforms and tools I'm comfortable with.</p>
+                        <div class="tools-grid">
+                            <div><span class="tool-logo capcut">C</span><b>CapCut</b></div><div><span class="tool-logo photoshop">Ps</span><b>Photoshop</b></div><div><span class="tool-logo cpp">C++</span><b>DEV-C++</b></div><div><span class="tool-logo eclipse">◉</span><b>Java Eclipse</b></div><div><span class="tool-logo vscode"><i class="fa-solid fa-code"></i></span><b>VS Code</b></div><div><span class="tool-logo pycharm">PC</span><b>PyCharm</b></div><div><span class="tool-logo canva">C</span><b>Canva</b></div>
+                        </div>
+                    </div>
+                    <div class="white-card skills-extra-card overall-skills-card"><h3><i class="fa-solid fa-chart-simple"></i> Overall Skills Level</h3><div class="overall-skills-body"><div class="skill-donut" role="img" aria-label="Overall proficiency 100 percent"><div><strong>100%</strong><span>Proficiency</span></div></div><ul class="skill-breakdown"><li><span>Design</span><b>100%</b></li><li><span>Development</span><b>100%</b></li><li><span>Creativity</span><b>100%</b></li><li><span>Communication</span><b>100%</b></li></ul></div><p class="improving-note"><i class="fa-solid fa-bullseye"></i> Continuously improving, always.</p></div>
+                    <div class="white-card skills-extra-card languages-card"><h3><i class="fa-solid fa-globe"></i> Languages</h3><p class="sub-desc">Languages I can communicate in.</p><div class="language-list"><div><span class="language-code">EN</span><p><b>English</b><small>Fluent</small></p></div><div><span class="language-code">FIL</span><p><b>Filipino</b><small>Fluent</small></p></div><div><span class="language-code">CEB</span><p><b>Cebuano</b><small>Native</small></p></div></div></div>
+                    <div class="dark-card skills-extra-card certifications-card"><h3><i class="fa-solid fa-medal"></i> Certifications <a href="#education">View all <i class="fa-solid fa-arrow-right"></i></a></h3><p class="sub-desc">Credentials that validate my skills.</p><div class="certifications-list"><div><span><i class="fa-solid fa-award"></i></span><p><b>The Magnifier</b><small>2024</small></p></div><div><span><i class="fa-solid fa-building-columns"></i></span><p><b>PUP-ISKOLAR TRO</b><small>2024</small></p></div></div></div>
+                    <div class="white-card skills-extra-card achievements-card"><h3><i class="fa-solid fa-trophy"></i> Notable Achievements</h3><p class="sub-desc">With Honor</p><ul><li>Designed 2+ c language project</li><li>Completed 1+ freelance project</li><li>Officer of PUP-Iskolartro</li><li>Member of the</li></ul></div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: CONTACT -->
+            <section id="contact" class="section contact-section">
+                <div class="left-contact-header">
+                    <span class="script-tag">Let's Connect!</span>
+                    <p class="sub-label"><i class="fa-solid fa-sparkle"></i> Get in Touch</p>
+                    <h2>CONTACT <br><span class="big-text">Me</span></h2>
+                    <p class="desc">Have a project, opportunity, or just want to say hello? I'd love to hear from you!</p>
+                    
+                    <div class="contact-icon-row">
+                        <a href="mailto:denvermanato0@gmail.com" class="c-btn enlarge-btn"><i class="fa-solid fa-envelope"></i><p>Send Me Email</p></a>
+                        <a href="#contact" class="c-btn enlarge-btn"><i class="fa-solid fa-paper-plane"></i><p>Send Message</p></a>
+                    </div>
+
+                    <div class="quote-box enlarge-btn">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>Good communication builds great collaborations.</p>
+                        <span>— Denver</span>
+                    </div>
+                </div>
+
+                <div class="right-contact-content">
+                    <div class="contact-info-card white-card enlarge-btn">
+                        <h3><i class="fa-solid fa-sparkle"></i> Contact Information</h3>
+                        <div class="info-grid">
+                            <div class="info-item"><i class="fa-solid fa-envelope"></i><div><label>Email</label><p>denvermanato0.com</p></div></div>
+                            <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><label>Location</label><p>Bansud, Oriental Mindoro, Philippines</p></div></div>
+                            <div class="info-item"><i class="fa-solid fa-phone"></i><div><label>Phone</label><p>+63 985 292 7525</p></div></div>
+                            <div class="info-item"><i class="fa-solid fa-clock"></i><div><label>Class hours</label><p>Tue - Sat, 9:00 AM - 8:00 PM</p></div></div>
+                        </div>
+                    </div>
+
+                    <div class="form-and-socials">
+                        <!-- Message Form -->
+                        <div class="white-card form-card enlarge-btn">
+                            <h3><i class="fa-solid fa-sparkle"></i> Send Me a Message</h3>
+                            <form id="contact-form">
+                                <div class="form-row">
+                                    <input name="name" type="text" placeholder="Your Name *" aria-label="Your name" required>
+                                    <input name="email" type="email" placeholder="Your Email *" aria-label="Your email" required>
+                                </div>
+                                <input name="subject" type="text" placeholder="What is this regarding?" aria-label="Subject">
+                                <textarea name="message" placeholder="Your Message *" aria-label="Your message" rows="4" required></textarea>
+                                <button type="submit" class="submit-btn enlarge-btn">
+                                    <i class="fa-solid fa-paper-plane"></i> Send Message <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Socials Card -->
+                        <div class="white-card socials-card enlarge-btn">
+                            <h4><i class="fa-solid fa-location-dot"></i> Find Me Here</h4>
+                            <div class="social-list">
+                                <a href="https://www.facebook.com/share/1AJHkSUCdK/" target="_blank" rel="noreferrer" class="enlarge-btn"><i class="fa-brands fa-facebook"></i><span>Facebook<small>Denvermanato</small></span></a>
+                                <a href="https://www.instagram.com/trwv3rye?xtok=MW15Mjhwb29oYWJmMw==" target="_blank" rel="noreferrer" class="enlarge-btn"><i class="fa-brands fa-instagram"></i><span>Instagram<small>Denvermanato</small></span></a>
+                                <a href="https://www.tiktok.com/@denvveer?_r=1&_t=ZS-9AOuKT6Ysxr" target="_blank" rel="noreferrer" class="enlarge-btn"><i class="fa-brands fa-tiktok"></i><span>TikTok<small>Denvermanato</small></span></a>
+                                <a href="https://m.me/dnvrmt" target="_blank" rel="noreferrer" class="enlarge-btn"><i class="fa-brands fa-facebook-messenger"></i><span>Messenger<small>Denvermanato</small></span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        const sections = [...document.querySelectorAll('.section')];
+        const navLinks = [...document.querySelectorAll('.nav-btn')];
+
+        document.querySelector('.talk-btn').addEventListener('click', () => {
+            document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.querySelector('.icon-btn').addEventListener('click', () => {
+            const query = window.prompt('Which portfolio section would you like to find?');
+            if (!query) return;
+            const match = sections.find(section => section.textContent.toLowerCase().includes(query.toLowerCase()) || section.id.includes(query.toLowerCase()));
+            if (match) match.scrollIntoView({ behavior: 'smooth' });
+            else window.alert('No matching section found. Try Home, About, My Journal, Education, Skills, or Contact.');
+        });
+
+        document.querySelectorAll('.action-btn, .goal-card [data-target]').forEach(button => {
+            button.addEventListener('click', () => document.getElementById(button.dataset.target || 'skills').scrollIntoView({ behavior: 'smooth' }));
+        });
+
+        const sectionObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                navLinks.forEach(link => link.classList.toggle('active', link.hash === `#${entry.target.id}`));
+            });
+        }, { threshold: 0.45 });
+        sections.forEach(section => sectionObserver.observe(section));
+
+        const journalDialog = document.querySelector('.journal-dialog');
+        let journalCloseTimer;
+        let journalAutoplayTimer;
+        let journalAutoplayStartTimer;
+        let journalPhotoCards = [...document.querySelectorAll('.journal-photo-card')];
+        const journalPhotoCount = document.querySelector('.journal-photo-count');
+        let activeJournalPhoto = 0;
+        const renderJournalPhotos = () => {
+            if (!journalPhotoCards.length) {
+                journalPhotoCount.textContent = '00 / 00';
+                document.querySelector('.journal-photo-stage').setAttribute('aria-label', 'No photos in the journal');
+                return;
+            }
+            document.querySelector('.journal-photo-stage').setAttribute('aria-label', 'Journal photo gallery');
+            journalPhotoCards.forEach((card, index) => {
+                const offset = (index - activeJournalPhoto + journalPhotoCards.length) % journalPhotoCards.length;
+                card.dataset.position = offset === 0 ? 'front' : offset === 1 ? 'right' : offset === journalPhotoCards.length - 1 ? 'left' : 'back';
+                card.setAttribute('aria-label', `${offset === 0 ? 'Current photo' : 'Show photo'}: ${card.querySelector('.journal-photo-caption').value || 'Add a caption'}`);
+            });
+            journalPhotoCount.textContent = `${String(activeJournalPhoto + 1).padStart(2, '0')} / ${String(journalPhotoCards.length).padStart(2, '0')}`;
+        };
+        const moveJournalPhoto = direction => {
+            if (!journalPhotoCards.length) return;
+            activeJournalPhoto = (activeJournalPhoto + direction + journalPhotoCards.length) % journalPhotoCards.length;
+            renderJournalPhotos();
+        };
+        renderJournalPhotos();
+        document.querySelector('.journal-photo-prev').addEventListener('click', () => moveJournalPhoto(-1));
+        document.querySelector('.journal-photo-next').addEventListener('click', () => moveJournalPhoto(1));
+        const bindJournalPhotoCard = card => {
+            const removeButton = document.createElement('button');
+            removeButton.type = 'button';
+            removeButton.className = 'journal-photo-remove';
+            removeButton.setAttribute('aria-label', 'Remove this photo');
+            removeButton.title = 'Remove photo';
+            removeButton.innerHTML = '<i class="fa-solid fa-trash-can" aria-hidden="true"></i>';
+            card.append(removeButton);
+            removeButton.addEventListener('click', event => {
+                event.stopPropagation();
+                const index = journalPhotoCards.indexOf(card);
+                if (index < 0) return;
+                const image = card.querySelector('img');
+                if (image.src.startsWith('blob:')) URL.revokeObjectURL(image.src);
+                card.remove();
+                journalPhotoCards.splice(index, 1);
+                if (!journalPhotoCards.length) activeJournalPhoto = 0;
+                else if (index < activeJournalPhoto) activeJournalPhoto--;
+                else if (activeJournalPhoto >= journalPhotoCards.length) activeJournalPhoto = 0;
+                renderJournalPhotos();
+            });
+            card.addEventListener('click', event => {
+                if (event.target.closest('.journal-photo-caption, .journal-photo-remove')) return;
+                const index = journalPhotoCards.indexOf(card);
+                if (index === activeJournalPhoto) moveJournalPhoto(1);
+                else { activeJournalPhoto = index; renderJournalPhotos(); }
+            });
+            card.addEventListener('keydown', event => {
+                if (event.target !== card || !['Enter', ' '].includes(event.key)) return;
+                event.preventDefault();
+                const index = journalPhotoCards.indexOf(card);
+                if (index === activeJournalPhoto) moveJournalPhoto(1);
+                else { activeJournalPhoto = index; renderJournalPhotos(); }
+            });
+            card.querySelector('.journal-photo-caption').addEventListener('input', renderJournalPhotos);
+        };
+        journalPhotoCards.forEach(bindJournalPhotoCard);
+        const photoUpload = document.querySelector('.journal-photo-upload');
+        document.querySelector('.journal-photo-add').addEventListener('click', () => photoUpload.click());
+        photoUpload.addEventListener('change', event => {
+            [...event.currentTarget.files].filter(file => file.type.startsWith('image/')).forEach(file => {
+                const card = document.createElement('article');
+                const photo = document.createElement('img');
+                const caption = document.createElement('input');
+                card.className = 'journal-photo-card';
+                card.dataset.photoIndex = journalPhotoCards.length;
+                card.dataset.position = 'back';
+                card.setAttribute('role', 'group');
+                card.tabIndex = 0;
+                photo.src = URL.createObjectURL(file);
+                photo.alt = file.name || 'Added journal photo';
+                caption.className = 'journal-photo-caption';
+                caption.type = 'text';
+                caption.maxLength = 90;
+                caption.placeholder = 'Write a caption...';
+                caption.setAttribute('aria-label', 'Caption for added photo');
+                card.append(photo, caption);
+                document.querySelector('.journal-photo-stage').append(card);
+                journalPhotoCards.push(card);
+                activeJournalPhoto = journalPhotoCards.length - 1;
+                bindJournalPhotoCard(card);
+                renderJournalPhotos();
+            });
+            event.currentTarget.value = '';
+        });
+        document.querySelector('.journal-book').addEventListener('click', () => {
+            window.clearTimeout(journalCloseTimer);
+            window.clearTimeout(journalAutoplayStartTimer);
+            window.clearInterval(journalAutoplayTimer);
+            journalDialog.showModal();
+            journalDialog.classList.remove('is-opening', 'is-closing');
+            requestAnimationFrame(() => {
+                journalDialog.classList.add('is-opening');
+                document.querySelector('.journal-dialog-close').focus();
+            });
+            journalAutoplayStartTimer = window.setTimeout(() => {
+                if (journalDialog.open && !journalDialog.classList.contains('is-closing')) {
+                    journalAutoplayTimer = window.setInterval(() => moveJournalPhoto(1), 4200);
+                }
+            }, 1700);
+        });
+        const closeJournal = () => {
+            if (!journalDialog.open || journalDialog.classList.contains('is-closing')) return;
+            window.clearTimeout(journalAutoplayStartTimer);
+            window.clearInterval(journalAutoplayTimer);
+            journalDialog.classList.remove('is-opening');
+            journalDialog.classList.add('is-closing');
+            journalCloseTimer = window.setTimeout(() => journalDialog.close(), 1500);
+        };
+        document.querySelector('.journal-dialog-close').addEventListener('click', closeJournal);
+        journalDialog.addEventListener('cancel', event => {
+            event.preventDefault();
+        });
+        journalDialog.addEventListener('close', () => {
+            window.clearTimeout(journalCloseTimer);
+            window.clearTimeout(journalAutoplayStartTimer);
+            window.clearInterval(journalAutoplayTimer);
+            journalDialog.classList.remove('is-opening', 'is-closing');
+        });
+
+        const comparePhotos = document.querySelector('.compare-photos');
+        const comparePanels = [...comparePhotos.querySelectorAll('.compare-panel')];
+        const compareArrow = comparePhotos.querySelector('.compare-arrow');
+        const setCompareView = panel => {
+            const isSamePanel = panel && panel.classList.contains('is-active');
+            comparePhotos.classList.toggle('is-expanded', Boolean(panel) && !isSamePanel);
+            comparePanels.forEach(item => {
+                const isActive = Boolean(panel) && !isSamePanel && item === panel;
+                item.classList.toggle('is-active', isActive);
+                item.setAttribute('aria-pressed', String(isActive));
+            });
+            const showBefore = panel?.classList.contains('after-panel');
+            compareArrow.setAttribute('aria-label', showBefore ? 'Show before photo' : 'Show after photo');
+            compareArrow.querySelector('i').className = `fa-solid fa-chevron-${showBefore ? 'left' : 'right'}`;
+        };
+        comparePanels.forEach(panel => panel.addEventListener('click', () => setCompareView(panel)));
+        compareArrow.addEventListener('click', () => {
+            const activePanel = comparePanels.find(panel => panel.classList.contains('is-active'));
+            const targetClass = !activePanel || activePanel.classList.contains('before-panel') ? 'after-panel' : 'before-panel';
+            const nextPanel = comparePanels.find(panel => panel.classList.contains(targetClass));
+            setCompareView(nextPanel);
+        });
+
+        document.querySelector('#contact-form').addEventListener('submit', event => {
+            event.preventDefault();
+            const formData = new FormData(event.currentTarget);
+            const subject = encodeURIComponent(formData.get('subject') || `Portfolio inquiry from ${formData.get('name')}`);
+            const body = encodeURIComponent(`Name: ${formData.get('name')}\nEmail: ${formData.get('email')}\n\n${formData.get('message')}`);
+            window.location.href = `mailto:denvermanato0@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+</body>
+</html>
